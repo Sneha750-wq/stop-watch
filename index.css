@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    height: 100vh;
+    width: 100vw;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    /* border: 2px solid white; */
+    height: 500px;
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+#circle {
+    height: 200px;
+    width: 200px;
+    border: 5px solid pink;
+    /* box-shadow: 0 0 10px blue; */
+    border-top: none;
+    border-right: none;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: ring2 1s linear infinite;
+    visibility: hidden;
+}
+
+#circle2 {
+    height: 250px;
+    width: 250px;
+    border: 5px solid blue;
+    /* box-shadow: 0 0 10px pink; */
+    border-left: transparent;
+    border-top: transparent;
+    position: absolute;
+    border-radius: 50%;
+    margin-bottom: 100px;
+    /* transition: all 0.5s ease ; */
+    animation: ring 1s linear infinite;
+    visibility: hidden;
+    
+            
+}
+
+@keyframes ring {
+    from{
+        /* box-shadow: 0 0 20px blue; */
+
+    }
+    to {
+        transform: rotate(360deg);
+        /* box-shadow: 0 0 20px blue; */
+
+    }
+}
+@keyframes ring2 {
+    to{
+        transform: rotate(-360deg);
+    }
+}
+
+.group{
+    /* border: 2px solid white; */
+    height: 50px;
+    width: 280px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+button{
+    height: 40px;
+    width: 80px;
+    border-radius: 20px;
+    border: none;
+    font-size: 20px;
+    
+}
+
+button:hover{
+    box-shadow: 0 0 20px white;
+    transform: scale(1.1);
+}
+
+#time{
+    color: white;
+    font-size: 25px;
+    position: absolute;
+    margin-bottom: 100px;
+}
